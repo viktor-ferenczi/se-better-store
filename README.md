@@ -3,7 +3,7 @@
 Space Engineers client plugin for [Pulsar](https://github.com/SpaceGT/Pulsar) that replaces the
 screen of the Store block with one that is quicker to trade on.
 
-**Status:** works in a test world, not released. The plugin is not on PluginHub yet.
+**Status:** works in a test world, not released. The plugin is not on Pulsar Hub yet.
 [Docs/Design.md](Docs/Design.md) is the design.
 
 ![The Buy tab](Docs/screenshots/buy.png "The Buy tab")
